@@ -1,5 +1,3 @@
-# Gettings Started
-
 To take advantage of Polymer Loopback Starter Kit you need to:
 
 1. Get a copy of the code.
