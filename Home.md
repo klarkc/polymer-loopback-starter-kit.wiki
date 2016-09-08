@@ -7,6 +7,8 @@ To take advantage of Polymer Loopback Starter Kit you need to:
 3. Modify the application to your liking.
 4. Deploy your production code.
 
+The tutorial for each topic is located in the sidebar.
+
 # Other Tutorials
 
 Check out the Polymer Starter Kit tutorials on [polymer-project.org](https://www.polymer-project.org):
