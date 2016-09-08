@@ -35,7 +35,7 @@ To enable Service Worker support for Polymer Loopback Starter Kit project use th
   -->
   ```
 3. Uncomment 'cache-config' in the `runSequence()` section of the 'default' gulp task, like below:
-[(gulpfile.js)](https://github.com/PolymerElements/polymer-starter-kit/blob/master/gulpfile.js)
+[(gulpfile.js)](https://github.com/klarkc/polymer-loopback-starter-kit/blob/master/gulpfile.js)
 
   ```JavaScript
   // Build Production Files, the Default Task
