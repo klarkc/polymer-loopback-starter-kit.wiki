@@ -26,4 +26,4 @@ Polymer 1.0 introduces a shim for CSS custom properties. We take advantage of th
   </dom-module>
   ```
 
-These style files are located in the [styles folder](app/styles/).
+These style files are located in the styles folder: `app/styles/`.
