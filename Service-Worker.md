@@ -91,7 +91,7 @@ If you find anything to still be stale, you can also try navigating to `chrome:s
 
 If for any reason you need to disable Service Worker support after previously enabling it, you can remove it from your Polymer Starter Kit project using these 4 steps:
 
-1. Remove references to the platinum-sw elements from your application [index](https://github.com/PolymerElements/polymer-starter-kit/blob/master/app/index.html).
-2. Remove the two Platinum Service Worker elements (platinum-sw/..) in [app/elements/elements.html](https://github.com/PolymerElements/polymer-starter-kit/blob/master/app/elements/elements.html)
-3. Remove 'precache' from the list in the 'default' gulp task ([gulpfile.js](https://github.com/PolymerElements/polymer-starter-kit/blob/master/gulpfile.js))
+1. Remove references to the platinum-sw elements from your application [index](https://github.com/klarkc/polymer-loopback-starter-kit/blob/master/app/index.html).
+2. Remove the two Platinum Service Worker elements (platinum-sw/..) in [app/elements/elements.html](https://github.com/klarkc/polymer-loopback-starter-kit/blob/master/app/elements/elements.html)
+3. Remove 'precache' from the list in the 'default' gulp task ([gulpfile.js](https://github.com/klarkc/polymer-loopback-starter-kit/blob/master/gulpfile.js))
 4. Navigate to `chrome://serviceworker-internals` and unregister any Service Workers registered by Polymer Starter Kit for your app just in case there's a copy of it cached.
