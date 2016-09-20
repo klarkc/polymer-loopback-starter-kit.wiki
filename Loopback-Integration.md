@@ -45,7 +45,7 @@ The instructions assume the name of the new model is 'MyModel'.
     }
     ```
 
- 6. Use lbclient anywhere:
+ 6. Use lbclient anywhere (even in your polymer elements code):
 
     ```js
     var lb = require('lbclient');
